@@ -88,6 +88,7 @@ Two checkpoints can share one message when the first needs no decision (for exam
 A stop condition in the plan or the roadmap is a checkpoint too: report what you found and wait, even if you think you know the fix.
 
 1. **Read** the notes folder's rules, then the roadmap and its research note, in full.
+   If the roadmap names an archive of a finished phase, don't read it through; search it as the roadmap's rules say.
    Notes go stale: check every claim your item relies on against the current code before acting on it, and tell the user when a note is wrong.
    Roadmap-specific rules and item text override the steps below where they differ.
 2. **Choose** the first available item in the roadmap's stated order: status "Not started" or "Next up", not blocked, not claimed.
@@ -156,6 +157,7 @@ A stop condition in the plan or the roadmap is a checkpoint too: report what you
       Keep the plan only if something in it has no other home yet, and say what and why.
       In your report, say what you moved and where, so the user can check.
     - Update any memory pointer, and commit the notes.
+    - If that merge finished a phase and the roadmap has grown large, propose archiving the phase; see "Archiving a finished phase" in `references/format.md`.
     - Reset the worktree for the next item: detach at `origin/main` and delete the local branch (`git branch -D`, since squash merges leave it unmerged). Never touch the remote.
     - Name the next item and the command to start it.
 
@@ -205,7 +207,7 @@ Follow `references/unattended.md`.
 
 ## References
 
-- `references/format.md`: roadmap format v1: the frontmatter, when to update it, and the structure rules.
+- `references/format.md`: roadmap format v1: the frontmatter, when to update it, the structure rules, and how to archive a finished phase.
 - `references/roadmap-template.md`: skeleton for a new roadmap, and the status values.
 - `references/parallel-work.md`: claim protocol and overlap rules for running items at the same time.
 - `references/research-fanout.md`: how to brief research agents during plan mode.
