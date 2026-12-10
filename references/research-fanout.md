@@ -18,7 +18,7 @@ Each agent starts with no context, so the brief carries everything:
 - Its scope, and which areas other agents cover.
 - A shared classification to report against (for example: read at use time / captured at construction / mixed / changed after startup), so reports can be merged.
 - Specific questions, including spot-checks that trace a value from definition to consumer.
-- Output: concise, a word limit, file references for every example, rough prevalence, and a section for risks and inconsistencies.
+- Output: concise enough to merge with the other agents' reports, with file references for every example, rough prevalence, and a section for risks and inconsistencies.
 
 ## After the reports come in
 

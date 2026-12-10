@@ -2,7 +2,7 @@
 
 An unattended run works every available item in one session without stopping to ask the user anything.
 It suits experiments the user reviews as a finished result: no team review, no issue tracker, nothing pushed.
-The design comes from a run that finished 14 items in under two hours with none needing attention; the per-item review was what caught real defects, so don't drop it to save time.
+The per-item review is what catches real defects, so keep it even when time is short.
 
 ## The rules section
 
